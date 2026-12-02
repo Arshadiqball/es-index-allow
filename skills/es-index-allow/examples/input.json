@@ -1,0 +1,9 @@
+{
+  "schema": [
+    "invoices-v2",
+    "customers-v2"
+  ],
+  "used": [
+    "invoices-v2"
+  ]
+}
